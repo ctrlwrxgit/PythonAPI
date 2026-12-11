@@ -7,5 +7,13 @@ app = Flask(__name__)
 def hello():
     return "Hello World"
 
+@app.route('/hello', methods=['GET'])
+def hello2():
+    return "Hello World2"
+
+@app.route('/hello', methods=['GET'])
+def hello3():
+    return "Hello World3"
+
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=False)

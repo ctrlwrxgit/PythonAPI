@@ -8,7 +8,7 @@ RUN python -m pip install --upgrade pip setuptools wheel
 
 # Install dependencies
 COPY requirements.txt .
-COPY COPY templates/ ./templates/
+COPY templates/ ./templates/
 
 RUN python -m pip install --no-cache-dir -r requirements.txt
 

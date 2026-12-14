@@ -11,5 +11,9 @@ def home():
 def home2():
     return render_template("page2.html")
 
+@app.route("/results")
+def results():
+    return results.py
+
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=5001, debug=False)
+    app.run(host='0.0.0.0', port=80, debug=False)

@@ -4,10 +4,10 @@ FROM python:3.12-slim
 WORKDIR /app
 
 # Copy application files
-COPY PythonAPI.py
+COPY PythonAPI.py .
 
 # Expose the service port
 EXPOSE 8000
 
 # Run the Python API
-CMD ["python", "api.py"]
+CMD ["python", "PythonAPI.py"]

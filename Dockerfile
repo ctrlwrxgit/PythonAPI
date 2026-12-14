@@ -8,6 +8,8 @@ RUN python -m pip install --upgrade pip setuptools wheel
 
 # Install dependencies
 COPY requirements.txt .
+COPY index.html .
+COPY page2.html .
 RUN python -m pip install --no-cache-dir -r requirements.txt
 
 # Copy application files

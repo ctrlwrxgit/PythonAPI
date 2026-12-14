@@ -10,6 +10,7 @@ RUN python -m pip install --upgrade pip setuptools wheel
 COPY requirements.txt .
 COPY /templates/index.html .
 COPY /templates/page2.html .
+
 RUN python -m pip install --no-cache-dir -r requirements.txt
 
 # Copy application files
